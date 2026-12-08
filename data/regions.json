@@ -147,7 +147,8 @@
  ]},
  "malaysia": {"zones": [
   {"level": "necessary", "poly": [[118.05, 5.9], [118.6, 5.95], [119.45, 5.3], [119.05, 4.95], [118.75, 4.45], [118.85, 4.0], [117.8, 4.05], [117.8, 4.35], [118.2, 4.6], [118.05, 4.95], [118.2, 5.4], [117.95, 5.75]], "approx": true, "label": "Øyer og kyst i østlige Sabah fra Sandakan til Tawau"},
-  {"level": "none", "adm": "MYS/ADM2", "names": ["Sandakan"], "label": "Landområdene i Sandakan-distriktet"}
+  {"level": "none", "adm": "MYS/ADM2", "names": ["Sandakan"], "label": "Landområdene i Sandakan-distriktet"},
+  {"level": "necessary", "point": [117.92, 6.50], "km": 3, "outside": true, "approx": true, "label": "Øyen Langkayan (Lankayan)"}
  ]},
  "mauritania": {"zones": [
   {"level": "necessary", "country": true, "label": "Mauritania utenom Nouakchott"},
