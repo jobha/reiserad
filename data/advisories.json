@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-07T14:24:33+0100",
+ "fetched": "2026-12-08T05:24:19+0100",
  "source": "https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/id2414273/",
  "failed": [],
  "countries": {
@@ -311,14 +311,7 @@
    "name": "Cuba",
    "page_updated": "16.07.2026",
    "ingress": "Cuba har for tiden problemer med det nasjonale strømnettet og det er mangel på drivstoff. Strømbrudd forekommer daglig over hele landet, og det påvirker vannforsyning, helsetilbud, og kommunikasjon. Nasjonale strømbrudd forekommer også hyppigere. Det er svært begrensede muligheter for å ta ut kontanter og reisende må ta med nok kontanter i euro eller amerikanske dollar for hele oppholdet. Det er også vanskelig å skaffe medisiner.",
-   "warning": {
-    "title": "Reiseadvarsel for Cuba",
-    "status": "SIST OPPDATERT: 16. JULI 2026 - FORTSATT GYLDIG",
-    "paragraphs": [
-     "Utenriksdepartementet fraråder reiser som ikke er strengt nødvendige til alle provinser på Cuba med unntak av Havanna, Artemisa, Mayabeque og Matanzas."
-    ]
-   },
-   "hash": "7ea656920f29",
+   "warning": null,
    "url": "https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_cuba/id2415595/"
   },
   "danmark": {
@@ -952,10 +945,10 @@
     "title": "Reiseadvarsel for Malaysia",
     "status": "SIST OPPDATERT: 06.12.2024 - FORTSATT GYLDIG",
     "paragraphs": [
-     "Utenriksdepartementet fraråder reise eller opphold som ikke er strengt nødvendig til øyene og dykkerstedene utenfor kysten av østlige Sabah fra Sandakan til Tawau. Reiseadvarslet gjelder også fra kysten og ti kilometer inn i landet av dette området, unntatt landområdene i distriktet Sandakan."
+     "Utenriksdepartementet fraråder reise eller opphold som ikke er strengt nødvendig til øyene og dykkerstedene utenfor kysten av østlige Sabah fra Sandakan til Tawau, samt øyen Langkayan."
     ]
    },
-   "hash": "589a36306330",
+   "hash": "a05f302ab40b",
    "url": "https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_malaysia/id2415975/"
   },
   "maldivene": {
