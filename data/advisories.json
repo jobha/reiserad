@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-11T06:54:01+0100",
+ "fetched": "2026-12-12T00:29:59+0100",
  "source": "https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/id2414273/",
  "failed": [],
  "countries": {
@@ -682,7 +682,7 @@
   },
   "italia": {
    "name": "Italia",
-   "page_updated": "19.11.2026",
+   "page_updated": "11.12.2026",
    "ingress": "Italia er et trygt land å reise og oppholde seg i, og de fleste reiser går trygt og uten spesielle problemer. Reisende må kunne vise gyldig pass eller nasjonalt ID-kort med reiserett på forespørsel fra myndighetene. Det kan forekomme vær- og naturhendelser som påvirker reiser og opphold i Italia. Se mer under «naturforhold og naturkatastrofer».",
    "warning": null,
    "url": "https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_italia/id2416484/"
@@ -1579,8 +1579,8 @@
   },
   "tanzania": {
    "name": "Tanzania",
-   "page_updated": "02.10.2026",
-   "ingress": "Tanzania opplevde høsten 2025 de verste politiske urolighetene i sin nyere historie. Risikoen for landsomfattende uro anses for å være redusert, men lokal uro kan fortsatt oppstå med liten eller ingen forhåndsvarsling.",
+   "page_updated": "11.12.2026",
+   "ingress": "Tanzania opplevde høsten 2025 de verste politiske urolighetene i sin nyere historie. Risikoen for nye, landsomfattende uroligheter anses nå som lav. Lokale demonstrasjoner kan likevel oppstå på kort varsel, særlig rundt politiske merkedager.",
    "warning": {
     "title": "Reiseadvarsel for Tanzania",
     "status": "SIST OPPDATERT 11. NOVEMBER 2025 - FORTSATT GYLDIG",
